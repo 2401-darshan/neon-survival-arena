@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Neon Survival Arena
 
 Top-down sci-fi survival arena built with Phaser 3, TypeScript and Vite.
@@ -23,3 +24,6 @@ npm test
 - [x] M0 Project setup (scaled canvas, scenes, EventBus, services, platform abstraction)
 - [x] M1 Player and arena (WASD or touch joystick, dash, camera follow, pause)
 - [x] M2 Combat core (auto-fire, pooled bolts, Drifters, spatial hash, damage and death, HUD)
+=======
+# neon-survival-arena
+>>>>>>> 12e4eac8d0e83f1155ea1bffe6089f6f16f32104
