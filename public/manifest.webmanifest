@@ -1,0 +1,9 @@
+{
+  "name": "Neon Survival Arena",
+  "short_name": "Neon Arena",
+  "start_url": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#07080f",
+  "theme_color": "#07080f"
+}
